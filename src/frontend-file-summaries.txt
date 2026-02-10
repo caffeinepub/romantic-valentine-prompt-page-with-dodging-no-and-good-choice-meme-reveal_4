@@ -1,0 +1,6 @@
+{
+  "frontend/src/App.tsx": "Main Valentine's Day interactive page with fixed question \"will u be my valentine Jiya?\", dodging \"No\" button, \"Yes\" button that triggers sound effect and celebration animation before revealing success view with new meme image and \"Good choice\" text, decorated with improved animated sunflowers.",
+  "frontend/src/index.css": "Global styles with romantic pink and white OKLCH color theme, improved sunflower pattern background (v2), custom romantic color utilities, gradient overlay, and celebration animation keyframes for heart burst and ring effects.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom romantic color tokens (romantic-pink, romantic-pink-dark, romantic-dark, romantic-light) mapped to CSS variables for consistent theming throughout the app.",
+  "frontend/src/components/CelebrationOverlay.tsx": "Lightweight celebration overlay component that renders a brief heart burst animation with 20 floating hearts radiating outward and a center burst effect, completing within 1.5 seconds without blocking interactions."
+}

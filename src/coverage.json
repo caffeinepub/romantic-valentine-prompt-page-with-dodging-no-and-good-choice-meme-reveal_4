@@ -1,0 +1,71 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-10T15:22:22.099Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 3,
+    "implemented": 3,
+    "items": [
+      {
+        "id": "REQ-10",
+        "summary": "Replace the current success-view meme image with a different image asset (keeping the success-view text \"Good choice\" unchanged).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/public/assets/generated/valentine-meme-good-choice-v2.dim_1200x800.png",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/public/assets/generated/valentine-meme-good-choice-v2.dim_1200x800.png",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-11",
+        "summary": "Improve the sunflower decorations across the app by replacing the current sunflower icon and repeating background pattern with better-looking sunflower graphics, and update the UI/CSS to reference the new sunflower assets.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/public/assets/generated/sunflower-icon-v2.dim_128x128.png",
+          "frontend/public/assets/generated/sunflower-pattern-v2.dim_1024x1024.png",
+          "frontend/src/App.tsx",
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/public/assets/generated/sunflower-icon-v2.dim_128x128.png",
+          "frontend/public/assets/generated/sunflower-pattern-v2.dim_1024x1024.png",
+          "frontend/src/App.tsx",
+          "frontend/src/index.css"
+        ]
+      },
+      {
+        "id": "REQ-9",
+        "summary": "Update the main question text to display exactly: \"will u be my valentine Jiya?\" (including the question mark), and remove/disable the optional name input so the prompt is no longer editable by the user.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/public/assets/generated/sunflower-icon-v2.dim_128x128.png",
+    "frontend/public/assets/generated/sunflower-pattern-v2.dim_1024x1024.png",
+    "frontend/public/assets/generated/valentine-meme-good-choice-v2.dim_1200x800.png",
+    "frontend/src/App.tsx",
+    "frontend/src/index.css",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

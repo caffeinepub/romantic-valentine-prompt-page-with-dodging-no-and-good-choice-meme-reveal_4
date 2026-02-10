@@ -1,0 +1,60 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-main-question-text-to-display-exactly-will-u-be-my-valentine-jiya-including-the-question-mark-and-remove-disable-the-optional-name-input-so-the-prompt-is-no-longer-editable-by-the-user",
+      "featureTitle": "Update the main question text to display exactly: \"will u be my valentine Jiya?\" (including the question mark), and remove/disable the optional name input so the prompt is no longer editable by the user.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-replace-the-current-success-view-meme-image-with-a-different-image-asset-keeping-the-success-view-text-good-choice-unchanged",
+      "featureTitle": "Replace the current success-view meme image with a different image asset (keeping the success-view text \"Good choice\" unchanged).",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-improve-the-sunflower-decorations-across-the-app-by-replacing-the-current-sunflower-icon-and-repeating-background-pattern-with-better-looking-sunflower-graphics-and-update-the-ui-css-to-reference-the-new-sunflower-assets",
+      "featureTitle": "Improve the sunflower decorations across the app by replacing the current sunflower icon and repeating background pattern with better-looking sunflower graphics, and update the UI/CSS to reference the new sunflower assets.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

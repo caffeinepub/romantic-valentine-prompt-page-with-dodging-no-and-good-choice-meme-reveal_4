@@ -1,0 +1,90 @@
+{
+  "kind": "build_request",
+  "title": "Replace success meme image, upgrade sunflower graphics, and set fixed prompt text for Jiya",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "text": "Update the main question text to display exactly: \"will u be my valentine Jiya?\" (including the question mark), and remove/disable the optional name input so the prompt is no longer editable by the user.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "and the text should be will u be my valentine Jiya?"
+        ]
+      },
+      "acceptanceCriteria": [
+        "On the initial screen, the heading text is exactly \"will u be my valentine Jiya?\"",
+        "There is no visible name input field on the page",
+        "Refreshing the page does not change the displayed prompt text"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Replace the current success-view meme image with a different image asset (keeping the success-view text \"Good choice\" unchanged).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "can u add some other image?"
+        ]
+      },
+      "acceptanceCriteria": [
+        "After clicking/tapping \"Yes\", the success view still shows the heading text \"Good choice\"",
+        "The success image displayed is not the existing file currently used (\"/assets/generated/valentine-meme-good-choice.dim_1200x800.png\"), and the UI references the new image file instead"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Improve the sunflower decorations across the app by replacing the current sunflower icon and repeating background pattern with better-looking sunflower graphics, and update the UI/CSS to reference the new sunflower assets.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "and better sunflowers?"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The corner sunflower decorations use the newly generated sunflower icon file(s) instead of the current one",
+        "The page background pattern uses the newly generated sunflower pattern file instead of the current one",
+        "No sunflower images are served from the backend; all are referenced as static frontend assets"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit files under frontend/src/components/ui (compose them only).",
+    "Do not modify frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, or frontend/src/main.tsx.",
+    "Keep backend as-is (single Motoko actor with no new functionality) unless strictly necessary for these UI changes.",
+    "All images must be included as static frontend assets and referenced directly from the UI/CSS (no backend image serving)."
+  ],
+  "nonGoals": [
+    "Changing the existing Yes/No interaction behavior (including the No-button dodge mechanics).",
+    "Changing the success-view text \"Good choice\".",
+    "Adding authentication or any Internet Identity-related flows.",
+    "Adding any new backend storage or APIs."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": [
+      "Replace the meme image with a different cute/romantic image (valentine-meme-good-choice.dim_1200x800.png > valentine-meme-good-choice-v2.dim_1200x800.png)",
+      "Improve the sunflower corner icon graphic (sunflower-icon.dim_128x128.png > sunflower-icon-v2.dim_128x128.png)",
+      "Improve the repeating sunflower background pattern graphic (sunflower-pattern.dim_1024x1024.png > sunflower-pattern-v2.dim_1024x1024.png)"
+    ]
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

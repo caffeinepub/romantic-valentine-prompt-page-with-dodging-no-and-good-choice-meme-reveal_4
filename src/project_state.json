@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 9,
+  "summary": "Interactive romantic Valentine’s web page (HTML/CSS/JS) for iPad Chrome: asks “will u be my valentine Jiya?” with Yes/No, No button dodges interaction, Yes shows a cute “Good choice” meme image; pink/white theme with improved sunflower decorations; add a sound effect or animation on Yes click.",
+  "architectural_notes": [
+    "Single-page static HTML/CSS/JS experience intended to run locally in Chrome on iPad."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Edit Images\n- Replace the meme image with a different cute/romantic image (valentine-meme-good-choice.dim_1200x800.png > valentine-meme-good-choice-v2.dim_1200x800.png)\n- Improve the sunflower corner icon graphic (sunflower-icon.dim_128x128.png > sunflower-icon-v2.dim_128x128.png)\n- Improve the repeating sunflower background pattern graphic (sunflower-pattern.dim_1024x1024.png > sunflower-pattern-v2.dim_1024x1024.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-page-interactive-valentine-prompt-that-displays-the-question-will-you-be-my-valentine-with-exactly-two-prominent-buttons-yes-and-no",
+      "title": "Create a single-page interactive Valentine prompt that displays the question “Will you be my Valentine?” with exactly two prominent buttons: “Yes” and “No”.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-no-button-dodge-behavior-so-it-moves-away-when-the-user-attempts-to-interact-with-it-hover-on-desktop-pointer-touch-interaction-on-ipad-to-effectively-prevent-clicking",
+      "title": "Implement the “No” button dodge behavior so it moves away when the user attempts to interact with it (hover on desktop; pointer/touch interaction on iPad) to effectively prevent clicking.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-when-the-user-clicks-taps-yes-transition-the-ui-to-a-success-view-that-displays-a-cute-meme-image-and-the-text-good-choice",
+      "title": "When the user clicks/taps “Yes”, transition the UI to a success view that displays a cute meme image and the text “Good choice”.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-romantic-visual-theme-using-a-pink-and-white-color-scheme-and-small-sunflower-decorations-throughout-the-page-while-keeping-the-page-simple-and-focused",
+      "title": "Apply a romantic visual theme using a pink-and-white color scheme and small sunflower decorations throughout the page while keeping the page simple and focused.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-generated-image-assets-to-the-frontend-as-static-files-and-reference-them-directly-from-the-ui-do-not-serve-images-via-the-backend",
+      "title": "Add generated image assets to the frontend as static files and reference them directly from the UI (do not serve images via the backend).",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-play-a-short-romantic-sound-effect-when-the-user-clicks-taps-the-yes-button-ensuring-it-works-in-ipad-chrome-autoplay-restricted-environments-by-triggering-playback-only-from-the-direct-user-gesture",
+      "title": "Play a short romantic sound effect when the user clicks/taps the “Yes” button, ensuring it works in iPad Chrome autoplay-restricted environments by triggering playback only from the direct user gesture.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-simple-celebratory-animation-tied-to-the-yes-click-tap-e-g-a-brief-heart-confetti-burst-overlay-and-or-a-button-pop-without-changing-the-existing-success-view-content-meme-image-and-good-choice-text",
+      "title": "Add a simple celebratory animation tied to the “Yes” click/tap (e.g., a brief heart/confetti burst overlay and/or a button ‘pop’), without changing the existing success-view content (meme image and “Good choice” text).",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-main-valentine-question-text-to-optionally-include-her-name-so-the-prompt-can-read-like-will-you-be-my-valentine-name-while-keeping-the-current-text-when-no-name-is-provided",
+      "title": "Update the main Valentine question text to optionally include her name, so the prompt can read like “Will you be my Valentine, <name>?” while keeping the current text when no name is provided.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-main-question-text-to-display-exactly-will-u-be-my-valentine-jiya-including-the-question-mark-and-remove-disable-the-optional-name-input-so-the-prompt-is-no-longer-editable-by-the-user",
+      "title": "Update the main question text to display exactly: \"will u be my valentine Jiya?\" (including the question mark), and remove/disable the optional name input so the prompt is no longer editable by the user.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-current-success-view-meme-image-with-a-different-image-asset-keeping-the-success-view-text-good-choice-unchanged",
+      "title": "Replace the current success-view meme image with a different image asset (keeping the success-view text \"Good choice\" unchanged).",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-improve-the-sunflower-decorations-across-the-app-by-replacing-the-current-sunflower-icon-and-repeating-background-pattern-with-better-looking-sunflower-graphics-and-update-the-ui-css-to-reference-the-new-sunflower-assets",
+      "title": "Improve the sunflower decorations across the app by replacing the current sunflower icon and repeating background pattern with better-looking sunflower graphics, and update the UI/CSS to reference the new sunflower assets.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Build a simple romantic interactive Valentine’s webpage (HTML/CSS/JS) runnable in iPad Chrome",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Implement Yes/No prompt where No button moves away on hover to prevent clicking",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "On Yes click, display a cute meme image with text “Good choice”",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Apply pink/white romantic styling with small sunflower decorations",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Add a sound effect and/or simple animation when the user clicks/taps “Yes”",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Personalize the Valentine prompt by adding her name (e.g., in the question or header text)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Replace the current “Good choice” meme image with a different image option",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Improve/replace the sunflower decorations with better-looking sunflower images/graphics",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Update the prompt text to exactly: “will u be my valentine Jiya?”",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Romantic Valentine prompt page with dodging “No” and “Good choice” meme reveal",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

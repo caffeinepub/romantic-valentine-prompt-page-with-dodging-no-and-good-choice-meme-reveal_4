@@ -1,0 +1,74 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Fixed prompt for Jiya and refreshed success/sunflower assets",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "summary": "Set the main prompt to a fixed, non-editable question addressed to Jiya and remove the optional name input.",
+      "acceptanceCriteria": [
+        "On the initial screen, the heading text is exactly \"will u be my valentine Jiya?\"",
+        "There is no visible name input field on the page",
+        "Refreshing the page does not change the displayed prompt text"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Replace the dynamic question generation with a fixed heading string exactly \"will u be my valentine Jiya?\" and remove/disable the optional name input UI and related state/logic while keeping the existing Yes/No interaction behavior unchanged. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Replace the success-view meme image with a new static asset while keeping \"Good choice\" unchanged.",
+      "acceptanceCriteria": [
+        "After clicking/tapping \"Yes\", the success view still shows the heading text \"Good choice\"",
+        "The success image displayed is not the existing file currently used (\"/assets/generated/valentine-meme-good-choice.dim_1200x800.png\"), and the UI references the new image file instead"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/valentine-meme-good-choice-v2.dim_1200x800.png",
+          "operation": "create",
+          "description": "Add the replacement cute/romantic success image asset as a static frontend file at frontend/public/assets/generated/valentine-meme-good-choice-v2.dim_1200x800.png."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Update the success-view image reference to use the new static asset frontend/public/assets/generated/valentine-meme-good-choice-v2.dim_1200x800.png, keeping the success-view heading text \"Good choice\" unchanged. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Upgrade sunflower corner decorations and repeating background pattern to use improved sunflower graphics referenced as static frontend assets.",
+      "acceptanceCriteria": [
+        "The corner sunflower decorations use the newly generated sunflower icon file(s) instead of the current one",
+        "The page background pattern uses the newly generated sunflower pattern file instead of the current one",
+        "No sunflower images are served from the backend; all are referenced as static frontend assets"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/sunflower-icon-v2.dim_128x128.png",
+          "operation": "create",
+          "description": "Add the improved sunflower corner icon as a static frontend asset at frontend/public/assets/generated/sunflower-icon-v2.dim_128x128.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/sunflower-pattern-v2.dim_1024x1024.png",
+          "operation": "create",
+          "description": "Add the improved repeating sunflower background pattern as a static frontend asset at frontend/public/assets/generated/sunflower-pattern-v2.dim_1024x1024.png."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Update all sunflower corner decoration <img> references to use the new static icon asset frontend/public/assets/generated/sunflower-icon-v2.dim_128x128.png (instead of the existing sunflower-icon.dim_128x128.png). Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update the global body background-image URL to reference the new static pattern asset frontend/public/assets/generated/sunflower-pattern-v2.dim_1024x1024.png (instead of the existing sunflower-pattern.dim_1024x1024.png), keeping it as a frontend-only static reference. Verify the component's usage instructions before implementing."
+        }
+      ]
+    }
+  ]
+}
